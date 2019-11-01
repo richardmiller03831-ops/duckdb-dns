@@ -4,7 +4,9 @@ import PageHeader from '../../components/page-header/index';
 const Roadmap = () => (
   <DefaultLayout>
     <PageHeader />
-    <p>Show all roadmaps here</p>
+    <div className="container">
+      <p>Show all roadmaps here</p>
+    </div>
   </DefaultLayout>
 );
 
