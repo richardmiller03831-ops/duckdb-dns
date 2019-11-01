@@ -6,7 +6,7 @@ export const BlockLink = styled.a`
   text-decoration: none;
   color: #000000;
   background: #ffffff;
-  padding: 28px 25px 25px;
+  padding: 26px 25px 25px;
   border-radius: 10px;
   box-shadow: rgba(0, 0, 0, 0.12) 0 5px 10px;
   transition: box-shadow 0.2s ease 0s;
